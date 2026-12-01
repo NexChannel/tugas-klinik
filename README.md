@@ -212,11 +212,41 @@ Pengembangan proyek dapat dilanjutkan dengan memperhatikan beberapa aspek beriku
 - Penyusunan dokumentasi teknis.
 - Peningkatan performa dan pemeliharaan aplikasi.
 
-## 11. Lisensi
+## 11. Lisensi dan Hak Cipta
 
-Ketentuan penggunaan, modifikasi, dan distribusi kode sumber mengikuti lisensi yang ditetapkan oleh pemilik repository.
+**tugas-klinik** merupakan perangkat lunak yang dikembangkan sebagai bagian dari proyek pengembangan sistem informasi berbasis web.
 
-Jika belum tersedia file `LICENSE`, jangan menganggap repository ini otomatis menggunakan lisensi tertentu.
+### Hak Cipta
+
+Copyright © 2026 NexChannel. All Rights Reserved.
+
+Seluruh kode sumber, struktur aplikasi, dokumentasi, desain antarmuka, serta komponen yang dikembangkan dalam proyek ini merupakan bagian dari karya intelektual pengembang, kecuali komponen pihak ketiga yang tunduk pada lisensi masing-masing.
+
+### Jenis Lisensi
+
+Proyek ini direncanakan menggunakan **MIT License**, yaitu lisensi perangkat lunak sumber terbuka yang memungkinkan penggunaan, penyalinan, modifikasi, penggabungan, publikasi, distribusi, pemberian sublisensi, dan penjualan salinan perangkat lunak dengan tetap memenuhi ketentuan lisensi.
+
+### Ketentuan Penggunaan
+
+Penggunaan dan distribusi perangkat lunak ini tunduk pada ketentuan berikut:
+
+1. Pemberitahuan hak cipta dan teks lisensi wajib disertakan pada salinan atau bagian substansial perangkat lunak.
+2. Pengguna diperbolehkan melakukan modifikasi dan pengembangan lebih lanjut.
+3. Pengguna diperbolehkan mendistribusikan perangkat lunak sesuai ketentuan MIT License.
+4. Perangkat lunak disediakan tanpa jaminan dalam bentuk apa pun, baik tersurat maupun tersirat.
+5. Pengembang tidak bertanggung jawab atas klaim, kerusakan, atau kewajiban yang timbul dari penggunaan perangkat lunak, sejauh diizinkan oleh hukum yang berlaku.
+
+### Dokumen Lisensi
+
+Teks lengkap lisensi dapat ditemukan pada file `LICENSE` di direktori utama repository.
+
+---
+
+<p align="center">
+  **TUGAS-KLINIK**
+  
+  Developed by NexChannel · 2026
+</p>
 
 ## 12. Informasi Repository
 
