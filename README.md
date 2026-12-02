@@ -2,17 +2,16 @@
 
 ### Pengembangan Sistem Berbasis Arsitektur Client-Server
 
-\<p align="center">
-&#x20; \<strong>CLINIC SYSTEM DEVELOPMENT PROJECT\</strong>
-\</p>
+<p align="center">
+  <strong>CLINIC SYSTEM DEVELOPMENT PROJECT</strong>
+</p>
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Project-Tugas%20Klinik-blue](https://img.shields.io/badge/Project-Tugas%20Klinik-blue)" alt="Project">
-&#x20; \<img src="[https://img.shields.io/badge/Architecture-Client--Server-green](https://img.shields.io/badge/Architecture-Client--Server-green)" alt="Architecture">
-&#x20; \<img src="[https://img.shields.io/badge/Platform-GitHub-black](https://img.shields.io/badge/Platform-GitHub-black)" alt="Platform">
-&#x20; \<img src="[https://img.shields.io/badge/Status-Development-orange](https://img.shields.io/badge/Status-Development-orange)" alt="Status">
-\</p>
-
+<p align="center">
+  <img src="https://img.shields.io/badge/Project-Tugas%20Klinik-blue" alt="Project">
+  <img src="https://img.shields.io/badge/Architecture-Client--Server-green" alt="Architecture">
+  <img src="https://img.shields.io/badge/Platform-GitHub-black" alt="Platform">
+  <img src="https://img.shields.io/badge/Status-Development-orange" alt="Status">
+</p>
 ---
 
 ## 1. Deskripsi Proyek
@@ -262,5 +261,8 @@ Teks lengkap lisensi dapat ditemukan pada file `LICENSE` di direktori utama repo
 **Repository:** [https://github.com/NexChannel/tugas-klinik](https://github.com/NexChannel/tugas-klinik)
 
 ---
-
-\<p align="center">   \<strong>TUGAS KLINIK\</strong>\<br>   \<em>Organized Development. Structured Architecture. Continuous Improvement.\</em>\<br>\<br>   Developed by \<strong>NexChannel\</strong> \</p>
+<p align="center">
+  <strong>CLIENT-SERVER</strong> <br>
+  <em>Structured Communication. Modular Development. Scalable Architecture.</em> <br><br>
+  Developed by <strong>NexChannel</strong>
+</p>
